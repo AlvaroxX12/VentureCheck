@@ -1,0 +1,9 @@
+{
+  "name": "VentureCheck - Auditor de Ideas de Negocio y Pitch Decks",
+  "short_name": "VentureCheck",
+  "description": "Evalúa la viabilidad de tu startup o Pitch Deck con criterios de capital riesgo.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a"
+}
